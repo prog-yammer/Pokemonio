@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Pokemonio</string>
+    <string name="height_key">Height (dm):</string>
+    <string name="width_key">Width (hg):</string>
+    <string name="base_experience_key">Base experience:</string>
+    <string name="abilities_key">Abilities:</string>
+</resources>
